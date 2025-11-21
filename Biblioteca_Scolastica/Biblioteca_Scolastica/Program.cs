@@ -10,26 +10,33 @@ namespace Biblioteca_Scolastica
     {
         static void Main(string[] args)
         {
-            Biblioteca biblioteca = new Biblioteca("Biblioteca Malatestiana", "Via della Repubblica");
-
-            biblioteca.Libri = new List<Libro>();
-            Libro libro1 = new Libro("Novecento", "Francesco Sassi", "1234567890");
-            Libro libro2 = new Libro("La fattoria degli animali", "George Orwell", "0987654321");
-            biblioteca.AggiungiLibro(libro1);
-            biblioteca.AggiungiLibro(libro2);
-            Console.WriteLine("Libri nella biblioteca:");
-
-            foreach (var libro in biblioteca.Libri)
+            while (true)
             {
-                Console.WriteLine($"{libro.Titolo} di {libro.Autore}");
-            }
+                Console.WriteLine("Benvenuto/a nella Biblioteca Malatestina");
+                Console.WriteLine("1. Gestisci Biblioteca");
+                Console.WriteLine("2. Aggiungi un libro");
+                Console.WriteLine("3. Esci");
+                Console.Write("Seleziona un'opzione: ");
 
-            biblioteca.RimuoviLibro(libro1);
-            Console.WriteLine("\nDopo la rimozione di un libro:");
+                string scelta = Console.ReadLine();
 
-            foreach (var libro in biblioteca.Libri)
-            {
-                Console.WriteLine($"{libro.Titolo} di {libro.Autore}");
+                switch (scelta)
+                {
+                    case "1":
+                        GestisciBiblioteca();
+                        break;
+
+                    case "2":
+                        AggiungiLibro();
+                        break;
+
+                    case "3":
+                        return;
+
+                    default:
+                        Console.WriteLine("Opzione non valida. Riprova.");
+                        break;
+                }
             }
         }
     }
