@@ -24,5 +24,24 @@ namespace Biblioteca_Scolastica
             NumeroDiPagine = numeroDiPagine;
         }
 
+        public string readingTime()
+        {
+            string tempoLettura;
+
+            if (NumeroDiPagine <= 100)
+            {
+                tempoLettura = "Tempo di lettura stimato: 1 ora";
+            }
+            else if (100 <= NumeroDiPagine && 200 >= NumeroDiPagine)
+            {
+                tempoLettura = "Tempo di lettura stimato è superiore di 2 ore";
+            }
+            else
+            {
+                tempoLettura = "Tempo di lettura stimato: 5 ore o più";
+            }
+            return tempoLettura;
+        }
+
     }
 }
