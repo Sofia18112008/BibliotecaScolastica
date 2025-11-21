@@ -34,11 +34,11 @@ namespace Biblioteca_Scolastica
             }
             else if (100 <= NumeroDiPagine && 200 >= NumeroDiPagine)
             {
-                tempoLettura = "Tempo di lettura stimato è superiore di 2 ore";
+                tempoLettura = "Tempo di lettura stimato è: 2 ore";
             }
             else
             {
-                tempoLettura = "Tempo di lettura stimato: 5 ore o più";
+                tempoLettura = "Tempo di lettura stimato è più di 2 ore";
             }
             return tempoLettura;
         }
