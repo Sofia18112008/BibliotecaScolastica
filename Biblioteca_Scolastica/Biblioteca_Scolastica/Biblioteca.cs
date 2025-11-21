@@ -22,7 +22,15 @@ namespace Biblioteca_Scolastica
             OrarioDiApertura = orarioDiApertura;
             OrarioDiChiusura = orarioDiChiusura;
         }
+           
+        public void AggiungiLibro(Libro libro)
+        {
+            Libri.Add(libro);
+        }
 
-
+        public void RimuoviLibro(Libro libro)
+        {
+            Libri.Remove(libro);
+        }
     }
 }
