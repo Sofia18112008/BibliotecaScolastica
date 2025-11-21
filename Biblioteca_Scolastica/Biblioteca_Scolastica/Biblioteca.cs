@@ -23,7 +23,7 @@ namespace Biblioteca_Scolastica
             OrarioDiChiusura = orarioDiChiusura;
         }
 
-        public void RimuoviLibro(Libro libro)
+        public void RimuoviLibro(Libro libro) // Rimuovi un libro
         {
             Libri.Remove(libro);
         }
