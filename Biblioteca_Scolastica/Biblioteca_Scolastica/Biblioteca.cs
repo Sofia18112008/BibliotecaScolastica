@@ -17,20 +17,19 @@ namespace Biblioteca_Scolastica
 
         public Biblioteca(string nome, string indirizzo, int orarioDiApertura, int orarioDiChiusura) 
         {
-            Nome = nome;
+            Nome = nome;    
             Indirizzo = indirizzo;
             OrarioDiApertura = orarioDiApertura;
             OrarioDiChiusura = orarioDiChiusura;
         }
-           
-        public void AggiungiLibro(Libro libro)
-        {
-            Libri.Add(libro);
-        }
-
         public void RimuoviLibro(Libro libro)
         {
             Libri.Remove(libro);
+        }
+
+        public void AggiungiLibro(Libro libro)
+        {
+            Libri.Add(libro);
         }
     }
 }
