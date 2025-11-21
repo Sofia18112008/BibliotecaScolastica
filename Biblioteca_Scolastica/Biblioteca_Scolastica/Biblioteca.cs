@@ -9,11 +9,11 @@ namespace Biblioteca_Scolastica
 {
     internal class Biblioteca
     {
-        public string Nome { get; set; }
-        public string Indirizzo { get; set; }
-        public int OrarioDiApertura { get; set; }
-        public int OrarioDiChiusura { get; set; }
-        public List<Libro> Libri { get; set; }
+        public string Nome { get; set; }    // Nome della biblioteca
+        public string Indirizzo { get; set; }   // Indirizzo della biblioteca
+        public int OrarioDiApertura { get; set; }   // Orario di apertura della biblioteca
+        public int OrarioDiChiusura { get; set; }   // Orario di chiusura della biblioteca
+        public List<Libro> Libri { get; set; }  // Elenco dei libri presenti nella biblioteca
 
         public Biblioteca(string nome, string indirizzo, int orarioDiApertura, int orarioDiChiusura) 
         {
